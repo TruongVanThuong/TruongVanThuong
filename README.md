@@ -4,10 +4,9 @@
 <h3 align="center">A passionate developer from Vietnam </h3>
 <p align="center"><img src="https://img.icons8.com/color/48/000000/vietnam-circular.png"/></p>
 
-- ✍ I'm a student of: [ FPT DA NANG](https://caodang.fpt.edu.vn/) .
-
-- 🌱 I’m currently learning **Back End.**
-
+🎓 Graduated from FPT Da Nang.
+💻 Backend Developer with 3 years of professional experience.
+🌱 Passionate about backend development, software engineering, and continuously learning new technologies.
 
 <!--
 **TruongVanThuong/TruongVanThuong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
